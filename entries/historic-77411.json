@@ -1,0 +1,34 @@
+{
+  "id": "historic-77411",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-14",
+  "time": "08:15",
+  "question": "Question of the day:\n\nDo you think the dorm rent will increase again next semester? Why?",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "Yes, because the heating system may need to be upgraded.",
+      "votes": 2
+    },
+    {
+      "text": "Yes, because government funding may be reduced.",
+      "votes": 6
+    },
+    {
+      "text": "Yes, but I don't know why.",
+      "votes": 42
+    },
+    {
+      "text": "No, I hope not",
+      "votes": 0
+    },
+    {
+      "text": "Yes, because people throw plastic bags in Biomüll",
+      "votes": 11
+    }
+  ],
+  "notes": ""
+}

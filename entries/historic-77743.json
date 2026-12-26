@@ -1,0 +1,50 @@
+{
+  "id": "historic-77743",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-15",
+  "time": "13:43",
+  "question": "Question of the day:\n\nDo you pay for public or private health insurance, and how does your monthly insurance cost compare to your monthly spending on food and drinks?",
+  "multipleChoice": false,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "Public: Insurance < 0.5 × Food",
+      "votes": 6
+    },
+    {
+      "text": "Public: 0.5 × Food ≤ Insurance < 0.8 × Food",
+      "votes": 0
+    },
+    {
+      "text": "Public: 0.8 × Food ≤ Insurance < 1.2 × Food",
+      "votes": 0
+    },
+    {
+      "text": "Public: 1.2 × Food ≤ Insurance < 2 × Food",
+      "votes": 1
+    },
+    {
+      "text": "Private: Insurance < 0.5 × Food",
+      "votes": 1
+    },
+    {
+      "text": "Private: 0.5 × Food ≤ Insurance < 0.8 × Food",
+      "votes": 0
+    },
+    {
+      "text": "Private: 0.8 × Food ≤ Insurance < 1.2 × Food",
+      "votes": 1
+    },
+    {
+      "text": "Private: 1.2 × Food ≤ Insurance < 2 × Food",
+      "votes": 0
+    },
+    {
+      "text": "😎 I do not pay for health insurance",
+      "votes": 13
+    }
+  ],
+  "notes": ""
+}

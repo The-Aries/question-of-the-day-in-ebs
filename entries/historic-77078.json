@@ -1,0 +1,30 @@
+{
+  "id": "historic-77078",
+  "kind": "followup",
+  "parentId": "historic-76739",
+  "date": "2026-12-10",
+  "time": "22:21",
+  "question": "Question of the day(Follow-up question):\n\nWhich of the following do you think can have intelligence?",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "👀 Can perceive and act, but cannot intentionally express thoughts.",
+      "votes": 6
+    },
+    {
+      "text": "👋 Can perceive, act and express thoughts through gestures or actions.",
+      "votes": 11
+    },
+    {
+      "text": "✍️ Writing only, no direct perception or physical interaction.",
+      "votes": 2
+    },
+    {
+      "text": "💬 Speech only, no direct perception or physical interaction.",
+      "votes": 2
+    }
+  ],
+  "notes": ""
+}
