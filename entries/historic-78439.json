@@ -1,0 +1,54 @@
+{
+  "id": "historic-78439",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-19",
+  "time": "17:21",
+  "question": "Question of the Day:\n\nWhat if our laundry room were run by residents instead of Studierendenwerk?\n\nDo you think this could improve our laundry experience? Would you support such a change?",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "😡 No. I disagree with the very first statement. The bar sucks.",
+      "votes": 0
+    },
+    {
+      "text": "😈 No. I don't want future generations to have a better life than we did.",
+      "votes": 0
+    },
+    {
+      "text": "🧓 No. I'm a conservative.",
+      "votes": 1
+    },
+    {
+      "text": "😱 No. I can live in shit, but please, no more changes.",
+      "votes": 0
+    },
+    {
+      "text": "😐 No. Just no. (I don't want to explain why.)",
+      "votes": 0
+    },
+    {
+      "text": "🇩🇪 No. This must be illegal in Germany.",
+      "votes": 0
+    },
+    {
+      "text": "🗳️ No. We live in a democracy. (If one person says no, it's a no for everyone.)",
+      "votes": 1
+    },
+    {
+      "text": "😰 No. What if it actually works?",
+      "votes": 0
+    },
+    {
+      "text": "🤔 No. Who are we going to complain about if we run everything ourselves?",
+      "votes": 5
+    },
+    {
+      "text": "🤑 No. What if the laundry room tutors become millionaires?",
+      "votes": 0
+    }
+  ],
+  "notes": ""
+}

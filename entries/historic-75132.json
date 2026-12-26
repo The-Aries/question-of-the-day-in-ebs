@@ -1,0 +1,58 @@
+{
+  "id": "historic-75132",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-11-30",
+  "time": "08:05",
+  "question": "Question of the day:\n\nWhat's stopping you from going to bed early? (let’s say before 22:30)",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "one more work",
+      "votes": 18
+    },
+    {
+      "text": "one more game",
+      "votes": 12
+    },
+    {
+      "text": "one more meal",
+      "votes": 8
+    },
+    {
+      "text": "no intention at all",
+      "votes": 9
+    },
+    {
+      "text": "one more reel",
+      "votes": 44
+    },
+    {
+      "text": "one more chapter",
+      "votes": 14
+    },
+    {
+      "text": "One more detail for DnD-campaign",
+      "votes": 3
+    },
+    {
+      "text": "It's not my time to sleep",
+      "votes": 10
+    },
+    {
+      "text": "Sudden urge to hang out",
+      "votes": 5
+    },
+    {
+      "text": "One more overthinking",
+      "votes": 7
+    },
+    {
+      "text": "Dealing with Consequences of Procrastination (23:59 deadline)",
+      "votes": 6
+    }
+  ],
+  "notes": ""
+}

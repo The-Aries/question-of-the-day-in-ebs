@@ -1,0 +1,50 @@
+{
+  "id": "historic-76739",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-08",
+  "time": "19:00",
+  "question": "Question of the day(not simple one):\n\nWhich of the following do you think can NOT have intelligence?",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "A person who has lost some sensory or motor functions.",
+      "votes": 0
+    },
+    {
+      "text": "A person who has lost all sensory and motor functions.",
+      "votes": 2
+    },
+    {
+      "text": "A person in a vegetative state.",
+      "votes": 7
+    },
+    {
+      "text": "An isolated but functioning central nervous system.",
+      "votes": 5
+    },
+    {
+      "text": "A central nervous system interacting with the world exclusively through artificial interfaces.",
+      "votes": 0
+    },
+    {
+      "text": "A purely artificial system without biological neurons.",
+      "votes": 0
+    },
+    {
+      "text": "Do I... have intelligence?",
+      "votes": 4
+    },
+    {
+      "text": "Hendrik",
+      "votes": 8
+    },
+    {
+      "text": "sounds like Chat GPT",
+      "votes": 6
+    }
+  ],
+  "notes": ""
+}

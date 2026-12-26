@@ -1,0 +1,34 @@
+{
+  "id": "historic-78172",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-17",
+  "time": "16:05",
+  "question": "Question of the Day\n\nDo you like the idea to give our washing machines and dryers names instead of numbers, what would you call them?\n\nShare your ideas, including the building, machine type and proposed name.",
+  "multipleChoice": true,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "Karl-Heinz",
+      "votes": 1
+    },
+    {
+      "text": "👎🏻 No",
+      "votes": 2
+    },
+    {
+      "text": "WASHington",
+      "votes": 14
+    },
+    {
+      "text": "Sir WASHalot",
+      "votes": 6
+    },
+    {
+      "text": "Rage against the washing machine",
+      "votes": 12
+    }
+  ],
+  "notes": ""
+}
