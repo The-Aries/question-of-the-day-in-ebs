@@ -1,0 +1,54 @@
+{
+  "id": "historic-75369",
+  "kind": "main",
+  "parentId": null,
+  "date": "2026-12-02",
+  "time": "11:27",
+  "question": "Question of the Day\n\nYes or No, Do you think robots/computers/programs can have a self?",
+  "multipleChoice": false,
+  "anonymous": false,
+  "participants": null,
+  "options": [
+    {
+      "text": "✅Yes, why no?",
+      "votes": 7
+    },
+    {
+      "text": "🤷Or... who cares?",
+      "votes": 0
+    },
+    {
+      "text": "❌No, why yes?",
+      "votes": 29
+    },
+    {
+      "text": "🫠Not sure I even have one myself.",
+      "votes": 8
+    },
+    {
+      "text": "🤡I'd like to consult AI first.",
+      "votes": 1
+    },
+    {
+      "text": "🤖I don’t think we have(From ChatGPT and Claude)",
+      "votes": 1
+    },
+    {
+      "text": "Google AI says its a process not an object 😔",
+      "votes": 0
+    },
+    {
+      "text": "Ǫ̶͔̻̖͕̗͖̙̙̅̓̿͗̋̓̀̄̚͝͠͝ͅf̵̪̩̹͔̻̖͉̞͙͋͌̐̉͋͌͑́̒̒̒̚͘͝͝ ̶̥̤̺̱͔̣́̽͆̀͂c̸̨̜͙̟̫̖̺̭̼͔͗́̎̉o̶̟̱͚͔̦̪̹͚͈̯̦͐̀͐̅̉̒̔̂́͌̿͜͝û̶͎̳̭͇̪͓̘̖̠̳̖͉̗̹̹́̈́̋̓̌̀̈̚͝ř̵̦͎̗͌̓͆̄́̍̾̅̎̔̀͑̆̕ͅṣ̷̢̙̹̝̜̈́̾͒͌̓̋̈́̀͆͝ė̶̢̠̹̲̲̭̝̝̐͂̾͆̀̿̅͂̏̕̚͠",
+      "votes": 3
+    },
+    {
+      "text": "Every object has a self",
+      "votes": 3
+    },
+    {
+      "text": "Actually nothing has a self it's a myth",
+      "votes": 1
+    }
+  ],
+  "notes": ""
+}
